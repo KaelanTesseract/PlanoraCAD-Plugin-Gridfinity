@@ -1,0 +1,8 @@
+id = "planora.gridfinity"
+name = "Gridfinity"
+version = "0.1.0"
+api = "1.1"
+author = "Dennis Guse"
+license = "GPL-3.0-only"
+description = "Erzeugt Gridfinity-Teile als je einen Körper: Behälter und Grundplatten, Raster frei wählbar (Vorgabe 42 mm), Magnetlöcher in eigener Größe, schlanke Platte mit Inseln für Magnete und Schrauben. Doppelklick auf den Körper öffnet den Dialog mit den gespeicherten Werten."
+rights = ["model-write"]
